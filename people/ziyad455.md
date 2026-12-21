@@ -23,9 +23,9 @@ In neul-labs:
 
 My projects:
 
-- [WhatsApp AI Automation Platform](https://github.com/ziyad455/whatsapp-automation) (in development): an agent that answers WhatsApp customers from each business's records. Webhooks are signature-checked, the agent's tools can't reach another business's data, unverified prices are withheld, and staff can take over any conversation. TypeScript, Mastra, PostgreSQL, Prisma.
-- [Tamazight MultiLingo](https://github.com/mindful-ai-dude/v3.6-Tamazight_MultiLingo_App): a team project on offline-first translation between Tamazight, Arabic, French and English. It reached the final phase of the Google DeepMind Gemma 3n Impact Challenge. I researched AI approaches and helped build the React Native app.
-- [DiffShow](https://github.com/ziyad455/diffshow): an npm CLI that turns local Git changes into a self-contained HTML report.
+- **WhatsApp AI Automation Platform** (in development): an agent that answers WhatsApp customers from each business's records. Webhooks are signature-checked, the agent's tools can't reach another business's data, unverified prices are withheld, and staff can take over any conversation. TypeScript, Mastra, PostgreSQL, Prisma.
+- **Tamazight MultiLingo**: a team project on offline-first translation between Tamazight, Arabic, French and English. It reached the final phase of the Google DeepMind Gemma 3n Impact Challenge. I researched AI approaches and helped build the React Native app.
+- **DiffShow**: an npm CLI that turns local Git changes into a self-contained HTML report.
 
 ## Experience
 
