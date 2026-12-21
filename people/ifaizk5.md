@@ -27,7 +27,7 @@ In m9m, a workflow automation engine in Go:
 Elsewhere:
 
 - [libunftp (Rust): add the MFMT command to an FTP server library](https://github.com/Cloudinvoke/libunftp/pull/671)
-- [datasketch (Python): reject a zero sample size in weighted MinHash](https://github.com/ekzhu/datasketch/pull/426)
+- datasketch (Python): reject a zero sample size in weighted MinHash (ekzhu/datasketch, PR 426)
 
 ## Experience
 
