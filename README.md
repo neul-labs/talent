@@ -11,12 +11,14 @@ Everyone listed here has had at least one pull request merged in a public [neul-
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/ShashankS1011.png?size=96" width="40" height="40" alt="ShashankS1011"> | [Shashank Singh](people/shashanks1011.md) · [@ShashankS1011](https://github.com/ShashankS1011)<br>India, UTC+5:30 | Android, Kotlin, and Systems Engineer | Open to offers<br>contract, consulting, full-time · remote | Android, Kotlin, Python, Systems, CI/CD | [3](https://github.com/search?q=org%3Aneul-labs+is%3Apublic+is%3Apr+is%3Amerged+author%3AShashankS1011&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
 
-- **Proof of work, not claims.** You can only be listed once a pull request of yours has been merged in a public neul-labs repository, and your page links it. An automated check confirms this on every pull request here, and the table shows how many neul-labs pull requests each person has had merged.
+- **Proof of work, not claims.** You can only be listed once a pull request of yours has been merged in a public neul-labs repository, and your page links it. An automated check confirms this on every pull request here, and the table shows how many neul-labs pull requests each person has had merged. The table is rebuilt automatically when a page changes and once a day.
 - **Real profiles.** Everyone listed has a complete GitHub profile with a name, a bio and their own profile picture, on an account in good standing. Accounts GitHub has flagged or suspended can't be listed.
 - **Run by the maintainer.** [@dipankar](https://github.com/dipankar) reviews and merges every page and every role post.
 - **A directory, not a team.** A page here gives no access to any neul-labs repository and doesn't make anyone a member of the organisation. Contributors are credited separately, on the contributor wall on the [neul-labs profile](https://github.com/neul-labs).
