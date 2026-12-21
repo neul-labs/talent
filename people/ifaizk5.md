@@ -3,8 +3,8 @@ github: ifaizk5
 name: Faiz Khan
 headline: Full-stack software engineer (React, TypeScript, Node.js) who also works in Go and Rust
 availability: open-to-offers
-open_to: full-time
-work_mode: remote
+open_to: full-time, part-time, contract
+work_mode: remote, hybrid, on-site
 location: Pakistan
 timezone: UTC+5
 areas: TypeScript, React, Node.js, NestJS, PostgreSQL, Go, Rust, Python
