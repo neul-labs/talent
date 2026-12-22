@@ -25,7 +25,7 @@ I fix correctness bugs in Python and Rust developer tools and AI agent libraries
 - [recurl #11: fail on a bad engine path instead of falling back to system curl](https://github.com/neul-labs/recurl/pull/11)
 - [rjest #18: exit with code 1 when no tests are found](https://github.com/neul-labs/rjest/pull/18)
 
-Outside neul-labs: merged fixes in [SciPy](https://github.com/scipy/scipy/pull/26970), [Pylint](https://github.com/pylint-dev/pylint/pull/11935) and [Docling](https://github.com/docling-project/docling/pull/5621).
+Outside neul-labs: merged fixes in SciPy, Pylint and Docling.
 
 ## Experience
 
