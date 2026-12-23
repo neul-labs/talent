@@ -3,7 +3,7 @@ github: mohseen28
 name: Mohseen Raja
 headline: Second-year CSE student at IIIT Delhi working in C, C++ and Python
 availability: open-to-offers
-open_to: internship
+open_to: part-time
 work_mode: remote
 location: New Delhi, India
 timezone: UTC+5:30
