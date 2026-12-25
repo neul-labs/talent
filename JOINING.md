@@ -9,7 +9,7 @@ All four are required. An automated check tests them on every pull request, and 
 3. **You have a proper profile picture.** A photo or image you uploaded yourself, not GitHub's default generated pattern.
 4. **Your account is in good standing** on GitHub and in our projects. The check looks your account up in GitHub's public user search; accounts GitHub has flagged or suspended don't appear there and can't be listed.
 
-Not there yet? Pick a [good first issue](https://github.com/search?q=org%3Aneul-labs+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues), and come back once your pull request has merged. The more of your work people can read, the stronger your page.
+Not there yet? Pick a [good first issue](https://github.com/search?q=org%3Aneul-labs+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) or an [`agent-ready` issue](https://github.com/search?q=org%3Aneul-labs+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues), or [pick a track](https://github.com/orgs/neul-labs/discussions/16) for a path through several projects, and come back once your pull request has merged. The more of your work people can read, the stronger your page.
 
 Adding a page doesn't give you access to any repository or make you a member of the neul-labs organisation. Contributors are credited on the contributor wall on the [neul-labs profile](https://github.com/neul-labs) whether or not they have a page here.
 
