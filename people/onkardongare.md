@@ -3,7 +3,7 @@ github: onkardongare
 name: Onkar Dongare
 headline: AI/ML developer focused on RAG and backend engineering
 availability: open-to-offers
-open_to: internship, part-time, collaboration
+open_to: part-time, collaboration, research
 work_mode: remote
 location: India
 timezone: UTC+5:30
