@@ -1,27 +1,29 @@
 ---
 github: marcelobregoli
 name: Marcelo Bregoli
-headline: Full-stack developer working on AI agents, APIs and automation
+headline: Python contributor to production AI-agent tooling
 availability: open-to-offers
-open_to: full-time, contract, collaboration
+open_to: contract, consulting, collaboration
 work_mode: remote
-areas: Python, AI agents, API integrations, automation, backend engineering, web applications, testing
-links: https://marcelo-bregoli.pages.dev/, https://github.com/marcelobregoli
+areas: Python, AI agents, backend reliability, asynchronous APIs, runtime compatibility, automated testing, CI/CD
+links: https://marcelo-bregoli.pages.dev/
 ---
 
 ## What I can do for you
 
-I build web applications, APIs, integrations and automation. I can help investigate production issues, implement focused backend changes, connect services through well-defined APIs, and add regression tests for compatibility and edge cases. I also contribute to AI-agent tooling, with recent work focused on Python compatibility and reliable timestamp handling.
+I work on Python backend systems and production AI-agent tooling, with a focus on reliability, compatibility and maintainable changes. I can help investigate backend defects, implement focused fixes, add regression tests and validate changes through automated test suites and CI.
+
+I am open to paid remote contract, consulting and collaboration opportunities.
 
 ## Proof of work
 
-- [fastagentic #161: use timezone-aware UTC timestamps](https://github.com/neul-labs/fastagentic/pull/161) — replaced naive UTC timestamps, preserved legacy checkpoint compatibility, and added regression coverage.
-- [fastagentic #105: replace deprecated coroutine detection](https://github.com/neul-labs/fastagentic/pull/105) — replaced 11 deprecated calls across eight modules and tested affected paths on Python 3.14.
+- [Replace deprecated coroutine detection for Python 3.14](https://github.com/neul-labs/fastagentic/pull/105) — replaced deprecated coroutine detection across eight modules and validated compatibility.
+- [Use timezone-aware UTC timestamps](https://github.com/neul-labs/fastagentic/pull/161) — improved timestamp handling and added regression coverage for API serialization and checkpoint compatibility.
 
 ## Experience
 
-Independent developer working across full-stack applications, backend integrations and automation.
+Independent entrepreneur building digital ventures, software products and operational systems.
 
 ## How to reach me
 
-Through the links above.
+Use the contact links on my website or reach me through GitHub.
