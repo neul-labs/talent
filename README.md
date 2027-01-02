@@ -6,7 +6,7 @@ Everyone listed here has had at least one pull request merged in a public [neul-
 
 **Hiring or looking for help?** Browse the directory below and contact people through the links on their page, or [post a role](https://github.com/neul-labs/talent/issues/new?template=role.yml).
 
-**Contributed to neul-labs?** [Add yourself](JOINING.md) and let your merged work find you clients and employers.
+**Contributed to neul-labs?** [Add yourself](JOINING.md) and let your merged work find you clients and employers. Not yet? [Pick a track](https://github.com/orgs/neul-labs/discussions/16) and start with a good first issue.
 
 ## Directory
 
